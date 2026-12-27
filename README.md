@@ -76,7 +76,7 @@ Here is an extensive list of Linux distributions along with their associated Git
     - GitHub: [https://github.com/BlackArch](https://github.com/BlackArch)
 
 17. **Tails (The Amnesic Incognito Live System)**  
-    - GitHub: [https://gitlab.tails.boum.org/tails](https://gitlab.tails.boum.org/tails)
+    - GitHub: [https://gitlab.tails.net/tails](https://gitlab.tails.net/tails)
 
 ---
 
@@ -104,39 +104,44 @@ Here is an extensive list of Linux distributions along with their associated Git
 23. **PureOS**  
     - GitLab: [https://source.puri.sm/](https://source.puri.sm/)
 
+24. **Kicksecure**  
+    - GitHub: [https://github.com/Kicksecure](https://github.com/Kicksecure)
+
+Comparison of Qubes OS, Tails, Whonix and Kicksecure by threat model (isolation, amnesia, Tor routing, hardened Debian): [The most secure Linux distros, ranked by threat model](https://secure-os.org/articles/most-secure-linux-distros/)
+
 ---
 
 ### **Education and Development**
 
-24. **DebianEdu/Skolelinux**  
+25. **DebianEdu/Skolelinux**  
     - Salsa: [https://salsa.debian.org/debian-edu](https://salsa.debian.org/debian-edu)
 
-25. **Elementary OS**  
+26. **Elementary OS**  
     - GitHub: [https://github.com/elementary](https://github.com/elementary)
 
-26. **Zorin OS**  
+27. **Zorin OS**  
     - Official Site: [https://zorinos.com/](https://zorinos.com/)
 
 ---
 
 ### **Specialized Distributions**
 
-27. **Raspberry Pi OS**  
+28. **Raspberry Pi OS**  
     - GitHub: [https://github.com/RPi-Distro](https://github.com/RPi-Distro)
 
-28. **SteamOS**  
+29. **SteamOS**  
     - GitHub: [https://github.com/ValveSoftware/SteamOS](https://github.com/ValveSoftware/SteamOS)
 
-29. **Clear Linux**  
+30. **Clear Linux**  
     - GitHub: [https://github.com/clearlinux](https://github.com/clearlinux)
 
-30. **NixOS**  
+31. **NixOS**  
     - GitHub: [https://github.com/NixOS](https://github.com/NixOS)
 
-31. **Slackware Linux**  
+32. **Slackware Linux**  
     - SlackBuilds: [http://slackbuilds.org/](http://slackbuilds.org/)
 
-32. **AstraOS**  
+33. **AstraOS**  
     - GitHub: [https://github.com/rafikulislammollaq-dev/astraos](https://github.com/rafikulislammollaq-dev/astraos)  
     - Note: an independent, lightweight desktop distribution built from Debian 13 packages, with a themed Xfce desktop and an AI assistant that has a seven-step confirmation set, a sandbox and undo. The ISO is built and booted in CI and the installer is exercised onto a blank disk. Early alpha, x86_64 only.
 
@@ -144,36 +149,36 @@ Here is an extensive list of Linux distributions along with their associated Git
 
 ### **Forensics and Recovery**
 
-32. **CAINE (Computer Aided INvestigative Environment)**  
+33. **CAINE (Computer Aided INvestigative Environment)**  
     - Official Site: [https://www.caine-live.net/](https://www.caine-live.net/)
 
-33. **Rescuezilla**  
+34. **Rescuezilla**  
     - GitHub: [https://github.com/rescuezilla/rescuezilla](https://github.com/rescuezilla/rescuezilla)
 
-34. **SystemRescue**  
+35. **SystemRescue**  
     - GitLab: [https://gitlab.com/systemrescue](https://gitlab.com/systemrescue)
 
 ---
 
 ### **Container-Based Distributions**
 
-35. **CoreOS (Fedora CoreOS)**  
+36. **CoreOS (Fedora CoreOS)**  
     - GitHub: [https://github.com/coreos/fedora-coreos-tracker](https://github.com/coreos/fedora-coreos-tracker)
 
-36. **RancherOS**  
+37. **RancherOS**  
     - GitHub: [https://github.com/rancher/os](https://github.com/rancher/os)
 
-37. **Flatcar Linux**  
+38. **Flatcar Linux**  
     - GitHub: [https://github.com/flatcar](https://github.com/flatcar)
 
 ---
 
 ### **Rolling Release Distributions**
 
-38. **Solus**  
+39. **Solus**  
     - GitHub: [https://github.com/GetSolus](https://github.com/GetSolus)
 
-39. **EndeavourOS**  
+40. **EndeavourOS**  
     - GitHub: [https://github.com/endeavouros-team](https://github.com/endeavouros-team)
 
 ---
