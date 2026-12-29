@@ -140,6 +140,10 @@ Here is an extensive list of Linux distributions along with their associated Git
     - GitHub: [https://github.com/rafikulislammollaq-dev/astraos](https://github.com/rafikulislammollaq-dev/astraos)  
     - Note: an independent, lightweight desktop distribution built from Debian 13 packages, with a themed Xfce desktop and an AI assistant that has a seven-step confirmation set, a sandbox and undo. The ISO is built and booted in CI and the installer is exercised onto a blank disk. Early alpha, x86_64 only.
 
+33. **HyperOS Shasta**  
+    - GitHub: [https://github.com/Mark48729756/hyperos-shasta](https://github.com/Mark48729756/hyperos-shasta)  
+    - Note: a desktop distribution based on Ubuntu 26.04 with KDE Plasma 6.6, its own Dock, lock screen and basic apps in Python and QML. GPL-3.0, first beta, x86_64 only. Not affiliated with Xiaomi HyperOS.
+
 ---
 
 ### **Forensics and Recovery**
